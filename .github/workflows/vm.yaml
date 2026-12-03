@@ -1,4 +1,4 @@
-name: Creating Virutal Machine on azure cloud for artifactory uploading and download 
+name: Creating Virutal Machine on azure cloud for Artifactory upload and download 
 on:
   push:
     branches:
